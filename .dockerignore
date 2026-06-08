@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.gitignore
+*.md
+certs
+nginx
+docker-compose.yml
+generate-certs.sh
+.env*
+.DS_Store
+*.log
